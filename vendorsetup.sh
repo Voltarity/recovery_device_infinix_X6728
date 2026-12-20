@@ -34,7 +34,8 @@ export FOX_VIRTUAL_AB_DEVICE=1
 export FOX_VENDOR_BOOT_RECOVERY=1
 export FOX_INSTALLER_VENDOR_BOOT_RAMDISK_INSTALL=1
 export FOX_USE_ZSTD_BINARY=1
-export FOX_USE_DMSETUP=1
+export FOX_REPLACE_TOOLBOX_GETPROP=1
+export FOX_ALLOW_EARLY_SETTINGS_LOAD=1
 
 if ! command -v patch >/dev/null 2>&1; then
 	echo "[X6728] Missing required command: patch"
