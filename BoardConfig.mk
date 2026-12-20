@@ -156,17 +156,12 @@ TW_INCLUDE_7ZA := true
 TW_INCLUDE_REPACKTOOLS := true
 TW_INCLUDE_LIBRESETPROP := true
 TW_INCLUDE_RESETPROP := true
-TW_INCLUDE_RESETPROP_SOURCE := true
 TW_INCLUDE_LPTOOLS := true
-TW_INCLUDE_ZSTD := true
 
 # TWRP file system
 TW_ENABLE_FS_COMPRESSION    := false
 TW_INCLUDE_NTFS_3G          := true
 TW_NO_EXFAT_FUSE            := true
-
-# Use dmctl to prevent error while formatting
-TW_USE_DMCTL := true
 
 # Debug
 TWRP_INCLUDE_LOGCAT := true
